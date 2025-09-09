@@ -64,8 +64,7 @@ document.addEventListener("DOMContentLoaded", (e) => {
 });
   
 //toLowerCase(): forma de hacerlo manualmente convirtiendo todo a minúsculas (o mayúsculas) antes de comparar
-//localeCompare:  Convierte ambos textos a minúsculas para que no importe si son mayúsculas o minúsculas, 
-// en general respeta reglas de idioma (tildes, ñ, etc.).
+//localeCompare: sirve para comparar alfabéticamente, en general respeta reglas de idioma (tildes, ñ, etc.).
 
   // texto.sort((a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
 
@@ -74,4 +73,5 @@ document.addEventListener("DOMContentLoaded", (e) => {
  
 
   showList(texto);  
+
 });
